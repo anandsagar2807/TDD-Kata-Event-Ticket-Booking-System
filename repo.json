@@ -1,0 +1,6 @@
+{
+  "name": "TDD-Kata-Event-Ticket-Booking-System",
+  "description": "Full-stack Event Ticket Booking System - Express + Prisma + Supabase + React + Tailwind",
+  "private": false,
+  "auto_init": false
+}
