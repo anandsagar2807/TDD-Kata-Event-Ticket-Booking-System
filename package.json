@@ -1,0 +1,14 @@
+{
+  "name": "ticket-booking-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack event ticket booking system (Supabase + Prisma + Express, React + Vite + Tailwind)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "test:coverage": "npm --prefix backend run test:coverage"
+  }
+}
